@@ -45,7 +45,7 @@ dea-catalog-tenets/
 ├── scripts/                         ← gates 1-6 + vendored shared toolchain
 ├── entities/v1-alpha/               ← records (population gated)
 ├── reconciliation/                  ← authorship-fields.yaml (+ registries)
-└── .github/workflows/               ← validate-catalogue, validate-allocation, validate-authorship
+└── .github/workflows/               ← catalogue, allocation, authorship and projection receiver/contract
 ```
 
 ## Local validation
