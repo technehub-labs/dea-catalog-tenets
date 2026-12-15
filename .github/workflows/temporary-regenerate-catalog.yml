@@ -1,9 +1,7 @@
 name: temporary-regenerate-catalog-index
 
 on:
-  push:
-    branches:
-      - chore/align-opendeam-validator-v0.9.3
+  pull_request:
 
 permissions:
   contents: write
