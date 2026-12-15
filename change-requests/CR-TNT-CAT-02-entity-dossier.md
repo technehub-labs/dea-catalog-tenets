@@ -6,7 +6,7 @@
 | Owner | Emmanuel A. Otchere |
 | Author | Emmanuel A. Otchere |
 | **Reviewer** | Emmanuel A. Otchere |
-| Status | Landed |
+| **Status** | Landed |
 | Date | 2026-12-06 (merged via PR #7) |
 | Scope | docs/entity-dossiers/ (additive documentation only) |
 | Related | Canonicalisation programme (2026-12-05/06); CR-022F resolution companions |
