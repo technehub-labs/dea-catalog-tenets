@@ -30,10 +30,10 @@ REQUIRED_METAMODEL_FIELDS = (
 
 EXPECTED_ID = "dea:catalog-tenets"
 EXPECTED_ABBREVIATION = "TNT"
-EXPECTED_METAMODEL_VERSION = "v0.8.0"
+EXPECTED_METAMODEL_VERSION = "v0.9.3"
 EXPECTED_ENTITY_ID = "dea:entity-tenet"
 EXPECTED_CLASS_ALIAS = "TNT"
-EXPECTED_LAYER = 'L2'
+EXPECTED_LAYER = "L2"
 
 
 def main() -> int:
@@ -68,8 +68,10 @@ def main() -> int:
     if mm.get("layer") != EXPECTED_LAYER:
         findings.append(f"metamodel.layer is {mm.get('layer')!r}, expected {EXPECTED_LAYER!r}")
     version = str(mm.get("version", ""))
-    if not re.fullmatch(r"v\d+\.\d+\.\d+(-[a-z0-9.]+)?", version):
+    if not re.fullmatch(r"v\\d+\\.\\d+\\.\\d+(-[a-z0-9.]+)?", version):
         findings.append(f"metamodel.version {version!r} is not a well-formed pin (vX.Y.Z[-tag])")
+    if version != EXPECTED_METAMODEL_VERSION:
+        findings.append(f"metamodel.version is {version!r}, expected {EXPECTED_METAMODEL_VERSION!r}")
 
     links = doc.get("links") or {}
     for link in ("metamodel_repo", "root_model", "github"):
