@@ -2,7 +2,7 @@
 
 > A non-binding, human-authored belief that guides decisions (e.g. API-first, prefer managed services). Informs one or more Guardrails; enforces nothing on its own.
 
-**Layer:** L2 : **Entity:** `dea:Tenet` (class alias `TNT`) : **Root model:** [OpenDEAM v0.8.0](https://github.com/technehub-labs/dea-architecture-framework) : **Metamodel:** [v1.0.0](https://github.com/technehub-labs/dea-metamodel)
+**Layer:** L2 : **Entity:** `dea:Tenet` (class alias `TNT`) : **Root model:** [OpenDEAM v0.9.3](https://github.com/technehub-labs/dea-architecture-framework) : **Metamodel:** [v1.0.0](https://github.com/technehub-labs/dea-metamodel)
 
 **Owner:** TechNeHub Labs
 
@@ -16,12 +16,15 @@ standard). Population is evidence-gated; see `docs/FOUNDATIONS.md` §7.
 
 | Item | State |
 |---|---|
-| Metamodel pointer | hybrid (identity + allocation blocks), pinned to OpenDEAM v0.8.0 |
-| Dependency manifest | `dependencies.yaml`: metamodel 1.0.0, root model v0.8.0, metaframework v2.6.0 |
+| Metamodel pointer | hybrid (identity + allocation blocks), pinned to OpenDEAM v0.9.3 |
+| Dependency manifest | `dependencies.yaml`: OpenDEA metamodel 1.0.0, OpenDEAM root model v0.9.3, metaframework v2.6.0 |
+| Allocation validator | Reusable workflow implementation `6c527202c9ca6165fab82eb5520d85b4c0b784d5`, validating model ref v0.9.3 |
 | Schema projection | metamodel v1.0.0 projection + catalogue-instance layer |
 | Record documentation standard | `docs/RECORD-STANDARD.md`, Gate 6 |
 | Population | gated on the population CR |
 | Generated index | `CATALOG.yaml`, regenerator + strict gate in CI |
+
+The reusable allocation validator is pinned to implementation commit `6c527202c9ca6165fab82eb5520d85b4c0b784d5`; its `model_ref` is OpenDEAM `v0.9.3`. The implementation revision identifies workflow code, not the model release.
 
 ## What this catalogue is
 
