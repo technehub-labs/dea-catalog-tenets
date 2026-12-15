@@ -21,7 +21,7 @@ catalog:
   metamodel_version: 1.0.0
   name: Tenet
   owner: TechNeHub Labs
-  repository: https://github.com/technehub-labs/dea-catalog-tenets
+  repository: https://github.com/technehub-labs/dea-catalog-tenets.git
   research_registers: []
   status: active
   version: 0.1.0
