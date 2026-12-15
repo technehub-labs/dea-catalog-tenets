@@ -24,7 +24,7 @@ standard). Population is evidence-gated; see `docs/FOUNDATIONS.md` §7.
 | Population | gated on the population CR |
 | Generated index | `CATALOG.yaml`, regenerator + strict gate in CI |
 
-The reusable allocation validator is pinned to implementation commit `6c527202c9ca6165fab82eb5520d85b4c0b784d5`; its `model_ref` is OpenDEAM `v0.9.3`.
+The reusable allocation validator is pinned to implementation commit `6c527202c9ca6165fab82eb5520d85b4c0b784d5`; its `model_ref` is OpenDEAM `v0.9.3`. The implementation revision identifies workflow code, not the model release.
 
 ## What this catalogue is
 
