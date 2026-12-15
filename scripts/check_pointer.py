@@ -68,7 +68,7 @@ def main() -> int:
     if mm.get("layer") != EXPECTED_LAYER:
         findings.append(f"metamodel.layer is {mm.get('layer')!r}, expected {EXPECTED_LAYER!r}")
     version = str(mm.get("version", ""))
-    if not re.fullmatch(r"v\\d+\\.\\d+\\.\\d+(-[a-z0-9.]+)?", version):
+    if not re.fullmatch(r"v\d+\.\d+\.\d+(-[a-z0-9.]+)?", version):
         findings.append(f"metamodel.version {version!r} is not a well-formed pin (vX.Y.Z[-tag])")
     if version != EXPECTED_METAMODEL_VERSION:
         findings.append(f"metamodel.version is {version!r}, expected {EXPECTED_METAMODEL_VERSION!r}")
