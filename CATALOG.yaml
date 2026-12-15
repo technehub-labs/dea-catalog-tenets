@@ -4,7 +4,7 @@ catalog:
     candidates: 0
     canonical: 0
     entities: 0
-    open_change_requests: 2
+    open_change_requests: 3
     research_files: 0
     retired: 0
   cross_cutting:
@@ -21,7 +21,7 @@ catalog:
   metamodel_version: 1.0.0
   name: Tenet
   owner: TechNeHub Labs
-  repository: https://github.com/technehub-labs/dea-catalog-tenets.git
+  repository: https://github.com/technehub-labs/dea-catalog-tenets
   research_registers: []
   status: active
   version: 0.1.0
